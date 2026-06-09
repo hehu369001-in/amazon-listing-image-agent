@@ -1,0 +1,19 @@
+﻿启动失败排查说明
+
+优先双击：START-DASHBOARD.vbs
+备用双击：start-dashboard.cmd
+中文入口：启动仪表盘.bat
+
+如果双击没有任何窗口，也没有生成 startup-diagnostics.log：
+1. 请确认不是在压缩包预览窗口里双击，必须先完整解压整个文件夹。
+2. 请把文件夹放到本地英文路径，例如 D:\amz_img_gen_mvp_GPT_01，不要放在微信/QQ/网盘临时目录。
+3. 右键压缩包 -> 属性 -> 如果看到“解除锁定/Unblock”，先勾选解除锁定，再重新解压。
+4. 如果 START-DASHBOARD.vbs 也没有窗口，检查是否生成 prelaunch-diagnostics.log。
+   - 没有生成：目标电脑拦截了脚本执行，通常是公司策略/杀毒/Windows Script Host 被禁用。
+   - 有生成但没有窗口：cmd.exe 可能被策略拦截。
+5. 可手动打开 CMD，进入项目目录后执行：
+   cd /d D:\amz_img_gen_mvp_GPT_01
+   start-dashboard.cmd
+
+正常启动后访问：
+http://localhost:3001

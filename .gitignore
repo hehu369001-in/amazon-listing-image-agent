@@ -1,0 +1,17 @@
+.worktrees/
+node_modules/
+.npm-cache/
+.next/
+.next-dev/
+.dashboard.pid
+dev-server.*.log
+*.log
+runtime/
+out/
+output/
+coverage/
+.env*
+!.env.example
+data/projects/*.json
+data/assets/
+.superpowers/
